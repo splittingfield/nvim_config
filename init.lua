@@ -1,0 +1,12 @@
+require("options")
+require("plugins")
+require("config.snacks")     -- before keymaps so Snacks global is available
+require("config.colorscheme")
+require("keymaps")
+require("config.nerdtree")
+require("config.lsp")
+require("config.treesitter")
+require("config.completion")
+require("config.autopairs")
+require("config.statusline")
+require("config.render-markdown")

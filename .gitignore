@@ -1,0 +1,7 @@
+# Plugin directories (managed by scripts/install.sh, not tracked in git)
+pack/plugins/start/
+pack/plugins/opt/
+
+# Neovim runtime files
+*.swp
+*.swo

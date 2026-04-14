@@ -1,0 +1,21 @@
+-- All plugins live in pack/plugins/start/ and are auto-loaded at startup.
+-- No plugins currently use opt/ — this file exists for future packadd calls
+-- and as the human-readable inventory of what is installed.
+--
+-- To add a plugin: see CLAUDE.md "Adding a plugin (complete procedure)"
+-- To install on a fresh system: run scripts/install.sh
+--
+-- Installed plugins:
+--   snacks.nvim        folke/snacks.nvim
+--   render-markdown    MeanderingProgrammer/render-markdown.nvim
+--   nerdtree           preservim/nerdtree
+--   nvim-lspconfig     neovim/nvim-lspconfig
+--   mason.nvim         williamboman/mason.nvim
+--   mason-lspconfig    williamboman/mason-lspconfig.nvim
+--   nvim-treesitter    nvim-treesitter/nvim-treesitter
+--   nvim-cmp           hrsh7th/nvim-cmp
+--   cmp-nvim-lsp       hrsh7th/cmp-nvim-lsp
+--   cmp-buffer         hrsh7th/cmp-buffer
+--   vim-solarized8     lifepillar/vim-solarized8
+--   lualine.nvim       nvim-lualine/lualine.nvim
+--   nvim-autopairs     windwp/nvim-autopairs
